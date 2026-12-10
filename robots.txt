@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://imparoj.github.io/rink-ledger/sitemap.xml
